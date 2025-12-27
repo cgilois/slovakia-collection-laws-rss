@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Zbierka zákonov Slovenskej republiky</title>
+    <link>https://www.slov-lex.sk</link>
+    <description>
+      Official laws and regulations of the Slovak Republic (Zbierka zákonov SR)
+    </description>
+    <language>sk-SK</language>
+    <generator>GitHub Pages</generator>
+  </channel>
+</rss>
